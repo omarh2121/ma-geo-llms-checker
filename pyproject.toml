@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ma-geo-llms-checker"
+version = "0.1.0"
+description = "Free MIT CLI to check /llms.txt, /llms-full.txt, and AI crawler access (10 AI bots) in robots.txt"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Ma Web Agency", email = "kontakt@mawebagency.dk" }
+]
+keywords = ["geo", "aeo", "seo", "llms.txt", "robots.txt", "ai-search", "gptbot", "claudebot"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Internet :: WWW/HTTP :: Site Management",
+]
+dependencies = [
+    "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+ma-geo-llms-checker = "ma_geo_llms_checker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ma_geo_llms_checker*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

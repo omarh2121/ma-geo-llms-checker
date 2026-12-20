@@ -1,0 +1,15 @@
+# Local launch drafts (never push to public GitHub)
+LAUNCH_POSTS.md
+
+# Python build & cache artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
